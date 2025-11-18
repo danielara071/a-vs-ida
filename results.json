@@ -1,0 +1,106 @@
+{
+  "25": {
+    "GA": {
+      "avg_runtime": 0.09788553333944744,
+      "avg_memory_mb": 0.014919492933485243,
+      "avg_nodes_explored": 5000,
+      "avg_path_cost": 81.81333333333333,
+      "success_rate": 1.0,
+      "best_path_cost": 72.20666666666666
+    },
+    "A*": {
+      "avg_runtime": 9.94777817848242e-05,
+      "avg_memory_mb": 0.0022676255967881945,
+      "avg_nodes_explored": 6,
+      "avg_path_cost": 72.20666666666666,
+      "success_rate": 1.0,
+      "best_path_cost": 72.20666666666666
+    },
+    "IDA*": {
+      "avg_runtime": 0.0005533444410603908,
+      "avg_memory_mb": 0.000244140625,
+      "avg_nodes_explored": 349,
+      "avg_path_cost": 72.20666666666666,
+      "success_rate": 1.0,
+      "best_path_cost": 72.20666666666666
+    }
+  },
+  "50": {
+    "GA": {
+      "avg_runtime": 0.0886678333400697,
+      "avg_memory_mb": 0.012360466851128472,
+      "avg_nodes_explored": 5000,
+      "avg_path_cost": 77.44,
+      "success_rate": 1.0,
+      "best_path_cost": 77.44
+    },
+    "A*": {
+      "avg_runtime": 0.00013132222294290032,
+      "avg_memory_mb": 0.0034425523546006945,
+      "avg_nodes_explored": 5.666666666666667,
+      "avg_path_cost": 77.44,
+      "success_rate": 1.0,
+      "best_path_cost": 77.44
+    },
+    "IDA*": {
+      "avg_runtime": 0.000446555563636745,
+      "avg_memory_mb": 0.00021107991536458334,
+      "avg_nodes_explored": 287.3333333333333,
+      "avg_path_cost": 77.44,
+      "success_rate": 1.0,
+      "best_path_cost": 77.44
+    }
+  },
+  "75": {
+    "GA": {
+      "avg_runtime": 0.12393308889133753,
+      "avg_memory_mb": 0.01469845241970486,
+      "avg_nodes_explored": 5000,
+      "avg_path_cost": 98.27555555555556,
+      "success_rate": 1.0,
+      "best_path_cost": 90.35666666666667
+    },
+    "A*": {
+      "avg_runtime": 0.00031284443684853613,
+      "avg_memory_mb": 0.009702894422743056,
+      "avg_nodes_explored": 10.333333333333334,
+      "avg_path_cost": 86.37666666666667,
+      "success_rate": 1.0,
+      "best_path_cost": 86.37666666666667
+    },
+    "IDA*": {
+      "avg_runtime": 0.004114066661309658,
+      "avg_memory_mb": 0.00031280517578125,
+      "avg_nodes_explored": 2650,
+      "avg_path_cost": 86.37666666666667,
+      "success_rate": 1.0,
+      "best_path_cost": 86.37666666666667
+    }
+  },
+  "100": {
+    "GA": {
+      "avg_runtime": 0.10895966667319751,
+      "avg_memory_mb": 0.012698703342013888,
+      "avg_nodes_explored": 5000,
+      "avg_path_cost": 88.99888888888889,
+      "success_rate": 1.0,
+      "best_path_cost": 85.01666666666667
+    },
+    "A*": {
+      "avg_runtime": 0.00047964445224756166,
+      "avg_memory_mb": 0.018259684244791668,
+      "avg_nodes_explored": 12.333333333333334,
+      "avg_path_cost": 81.82666666666667,
+      "success_rate": 1.0,
+      "best_path_cost": 81.82666666666667
+    },
+    "IDA*": {
+      "avg_runtime": 0.00924565555760637,
+      "avg_memory_mb": 0.0004119873046875,
+      "avg_nodes_explored": 5933.333333333333,
+      "avg_path_cost": 81.82666666666667,
+      "success_rate": 1.0,
+      "best_path_cost": 81.82666666666667
+    }
+  }
+}
